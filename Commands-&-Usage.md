@@ -1,4 +1,3 @@
-# Commands & Usage
 
 Commands are prefixed with `!` and **only available to admin users** (`ADMIN_USER_IDS` in `.env`).
 
