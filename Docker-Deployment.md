@@ -1,4 +1,4 @@
-# Docker Deployment
+
 
 The bot is built to run **entirely in Docker**.
 
