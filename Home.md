@@ -21,16 +21,6 @@ It is **fully configurable at runtime** via `.env` and Discord commands, and run
 - Polls Reddit at a set interval and remembers posted IDs to avoid duplicates.
 - Debug mode for testing (stops after one loop).
 
----
 
-## Quick Links
-- [Installation Guide](Installation.md)
-- [Configuration Details](Configuration.md)
-- [Commands & Usage](Commands.md)
-- [How It Works (Internal Flow)](HowItWorks.md)
-- [Webhook & Platform Integrations](Integrations.md)
-- [Docker Deployment](Docker.md)
-- [Troubleshooting & FAQ](Troubleshooting.md)
-- [Contributing](Contributing.md)
 
 ---
