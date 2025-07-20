@@ -14,7 +14,7 @@ It is **fully configurable at runtime** via `.env` and Discord commands, and run
 ## Key Features
 - Monitors a single subreddit (configurable live).
 - Filters posts by allowed flairs (or sends all posts if none set).
-- Sends notifications to a Discord webhook (with rich embeds).
+- Sends notifications to a webhook (with rich embeds).
 - Optionally sends DMs to a configurable list of Discord users.
 - Dynamic configuration updates via Discord commands.
 - Writes changes to `.env` so they persist after restarts.
