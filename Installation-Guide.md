@@ -32,7 +32,7 @@ Copy the sample file:
 ```bash
 cp .env.example .env
 ```
-Edit `.env` with your keys and options (see [Configuration](Configuration.md)).
+Edit `.env` with your keys and options (see [Configuration](Configuration)).
 
 Key example:
 ```ini
