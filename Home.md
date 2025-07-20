@@ -1,6 +1,6 @@
 # MultiNotify Wiki
 
-Welcome to the **MultiNotify Wiki** — the comprehensive documentation for the Reddit-to-Discord notification bot.
+Welcome to the **MultiNotify Wiki** — the comprehensive documentation for the MultiNotify notification bot.
 
 This bot polls Reddit for new posts in a specified subreddit, optionally filters by flair, and sends notifications to:
 - A **Discord channel via webhook**
