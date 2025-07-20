@@ -1,5 +1,4 @@
-# Webhooks & Platform Integrations 
-
+ 
 MultiNotify can send to:
 - Discord (channel via webhook, with embeds)
 - Direct Discord DMs
