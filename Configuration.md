@@ -11,7 +11,7 @@ The bot loads **all configuration from `.env`** at container start, but most set
 REDDIT_CLIENT_ID=        # Reddit API client ID
 REDDIT_CLIENT_SECRET=    # Reddit API client secret
 DISCORD_BOT_TOKEN=       # Bot token for running commands & DMs
-SUBREDDIT=selfhosted     # Subreddit to monitor (only one)
+SUBREDDIT=  # Subreddit to monitor (only one)
 ```
 
 ### Optional
