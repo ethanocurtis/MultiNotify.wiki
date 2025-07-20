@@ -1,20 +1,20 @@
 # **MultiNotify Wiki**
 
 ## **Getting Started**
-- [Home](Home.md)
-- [Installation Guide](Installation.md)
+- [Home](Home)
+- [Installation Guide](Installation-Guide)
 
 ## **Setup & Configuration**
-- [Configuration](Configuration.md)
-- [Commands & Usage](Commands.md)
+- [Configuration](Configuration)
+- [Commands & Usage](Commands-&-Usage)
 
 ## **Advanced**
-- [How It Works](HowItWorks.md)
-- [Webhooks & Platform Integrations](Integrations.md)
-- [Docker Deployment](Docker.md)
+- [How It Works](How-It-Works)
+- [Webhooks & Platform Integrations](Webhooks-&-Platform-Integrations)
+- [Docker Deployment](Docker-Deployment)
 
 ## **Support**
-- [Troubleshooting & FAQ](Troubleshooting.md)
+- [Troubleshooting & FAQ](Troubleshooting-&-FAQ)
 
 ## **Development**
-- [Contributing](Contributing.md)
+- [Contributing](Contributing)
