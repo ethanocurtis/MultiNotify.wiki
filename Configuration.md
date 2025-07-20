@@ -1,4 +1,4 @@
-# Configuration 
+
 
 The bot loads **all configuration from `.env`** at container start, but most settings can be updated live using Discord commands (see [Commands](Commands.md)).
 
