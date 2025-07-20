@@ -3,7 +3,7 @@
 ## No Notifications
 - Check logs: `docker logs multinotify`.
 - Verify `DISCORD_WEBHOOK_URL` is correct.
-- Ensure the subreddit exists and has recent posts.
+- Ensure the subreddit exists and has recent posts. (Case sensitive)
 
 ## Bot Crashes
 - Likely invalid tokens or missing `.env` variables.
