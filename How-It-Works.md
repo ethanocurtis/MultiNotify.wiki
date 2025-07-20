@@ -1,4 +1,4 @@
-# How It Works (Internal Flow)
+# (Internal Flow)
 
 This page explains the **inner workings** of MultiNotify.
 
